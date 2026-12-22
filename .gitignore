@@ -1,0 +1,15 @@
+# Your blog. It lives beside the app but is never part of this repository:
+# posts, drafts, settings, photos, added fonts, and the finished website.
+/content/
+/site/
+
+node_modules/
+*.tmp
+*.log
+.env*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/
